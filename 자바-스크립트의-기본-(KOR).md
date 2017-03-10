@@ -68,8 +68,8 @@ var y = "maybe tomorrow";
 문자열의 길이를 지정합니다.
 
 ```javascript
-var str = "나는 절임 먹기를 좋아한다."
-console.log (str.length); // 22
+var str = "I like to eat pickles."
+console.log(str.length); // 22
 ```
 
 ** indexOf (str) **
@@ -77,21 +77,21 @@ console.log (str.length); // 22
 캐릭터 라인 내에서 지정된 텍스트가 최초로 나타나는 (위치의) 인덱스를 돌려줍니다. 검색 문자열을 찾을 수없는 경우 -1을 반환합니다.
 
 ```javascript
-var str = "나는 사과를 먹는다.";
-var pos = str.indexOf ( "eat");
-console.log (pos); // 10
-pos = str.indexOf ( "pears");
-console.log (pos); // -1
+var str = "I like to eat apples.";
+var pos = str.indexOf("eat");
+console.log(pos); // 10
+pos = str.indexOf("pears");
+console.log(pos); // -1 
 ```
 
-** 하위 문자열 (시작, 끝) **
+** substring (시작, 끝) **
 
 문자열의 일부를 추출하여 추출한 부분을 새 문자열로 반환합니다. 이 메서드는 시작 매개 변수와 종료 매개 변수의 두 가지 매개 변수를 사용합니다.
 
 ```javascript
-var str = "나는 사과를 먹는다.";
-var newStr = str.substring (2, 6);
-console.log (newStr); // "처럼"
+var str = "I like to eat apples.";
+var newStr = str.substring(2, 6);
+console.log(newStr); // "like"
 ```
 
 ** toLowerCase (), toUpperCase () **
@@ -99,19 +99,19 @@ console.log (newStr); // "처럼"
 이 함수는 문자열을 모두 대문자 또는 모두 소문자로 변환합니다.
 
 ```javascript
-var str = "나는 사과를 먹는다.";
-var lowerStr = str.toLowerCase ();
-console.log (lowerStr); // "나는 사과 먹고 싶다."
-var upperStr = str.toUpperCase ();
-console.log (upperStr); // "먹고 싶다."
+var str = "I like to eat apples.";
+var lowerStr = str.toLowerCase();
+console.log(lowerStr); // "i like to eat apples."
+var upperStr = str.toUpperCase();
+console.log(upperStr); // "I LIKE TO EAT APPLES."
 ```
 
-### 부울
+### Boolean
 
 "참"또는 "거짓"값. 부울 변수는 조건부 테스트 및 상태 추적에 자주 사용됩니다.
 
 ```javascript
-var n = 거짓;
+var n = false;
 var m = true;
 ```
 
@@ -123,28 +123,28 @@ var m = true;
 
 ### null 및 undefined
 
-값이없는 변수의 값은 정의되지 않습니다. 값을 null로 설정하면 변수를 비울 수 있습니다.
+값이 없는 변수의 값은 정의되지 않습니다. 값을 null로 설정하면 변수를 비울 수 있습니다.
 
 ```javascript
-var 자동차; // 값이 정의되지 않았습니다.
-var 사람 = null; // 값은 null입니다.
+var cars;              // value is undefined
+var person = null;     // value is null
 ```
 
-## 과제
+## 대입
 
 변수가 선언되면 변수에 값을 할당 한 다음 조작에 변수를 사용할 수 있습니다.
 
 ```javascript
 var x = 5;
 x = 5 + 5;
-x = "고양이";
+x = "cat";
 var y = 5.5;
 y = x;
 ```
 
 # 연산자
 
-### 과제
+### 대입
 *`=`
 
 수학
@@ -152,9 +152,9 @@ y = x;
 *`-`빼기
 *`*`곱셈
 *`/`구분
-* '%'모듈로
-*`++ '는 하나의 속기를 더한다.
-*`--`는 하나의 약식을 뺍니다.
+* '%'나머지값얻기
+*`++ '1을 더합니다
+*`--`1을 뺍니다.
 
 ### 관계형
 *`> =`보다 크거나 같음
@@ -178,7 +178,7 @@ y = x;
 ```javascript
 var x = 1;
 if (x> 0) {
-  // 일부 코드를 실행하십시오.
+  // 일부 코드를 실행합니다.
 }
 ```
 
@@ -187,9 +187,9 @@ if (x> 0) {
 ```javascript
 var x = 1;
 if (x> 0) {
-  // 일부 코드를 실행하십시오.
+  // 일부 코드를 실행합니다.
 } else {
-  // 다른 코드를 실행하십시오.
+  // 다른 코드를 실행합니다.
 }
 ```
 
@@ -198,11 +198,11 @@ if (x> 0) {
 ```javascript
 var x = 1;
 if (x> 5) {
-  // 일부 코드를 실행하십시오.
+  // 일부 코드를 실행합니다.
 } else if (x <-5) {
-  // 다른 코드를 실행하십시오.
+  // 다른 코드를 실행합니다.
 } else {
-  // 다른 다른 코드를 실행한다.
+  // 다른 다른 코드를 실행합니다.
 }
 ```
 
@@ -210,19 +210,19 @@ if (x> 5) {
 ```javascript
 var x = 1;
 if (x> -5 && x <5) {
-  // 일부 코드를 실행하십시오!
+  // 일부 코드를 실행합니다!
 }
 ```
 
 ```javascript
-var x = "푸딩";
+var x = "puddings";
 if (x.length === 8 || x.indexOf ( "ding") === -1) {
-  // 일부 코드를 실행하십시오!
+  // 일부 코드를 실행합니다!
 }
 ```
-# 루프
+# 반복문
 
-### 동안
+### While
 
 조건부 (if / else) 문과 마찬가지로 while 루프는 부울 테스트를 사용합니다. 부울 테스트는 중괄호로 묶인 명령이 실행될 수 있도록 true로 평가되어야합니다. 차이점은 테스트 조건이 거짓이 될 때까지 명령이 계속 실행된다는 것입니다.
 
@@ -252,22 +252,22 @@ for (var x = 0; x <10; x ++) {
 
 ```javascript
 function doSomething () {
-  // 여기에서 물건이 발생합니다.
+  // 여기에서 무엇인가 발생합니다.
 }
-doSomething (); // 함수를 호출한다.
+doSomething (); // 함수를 호출합니다.
 ```
 
 ```javascript
-함수 sayHello () {
+function sayHello () {
   console.log ( "hello");
 }
-sayHello (); // 함수를 호출한다.
+sayHello (); // 함수를 호출합니다.
 ```
 
 ```javascript
 // with p5.js
 function changeBackground () {
-  배경 (무작위 (255), 무작위 (255), 무작위 (255));
+  background(random(255), random(255), random(255));
 }
 ```
 
@@ -276,10 +276,10 @@ function changeBackground () {
 함수는 인수 또는 매개 변수로 알려진 값을 입력으로 사용할 수도 있습니다. 이 경우 매개 변수 (값을 나타내는 이름)는 함수의 괄호 안에 쉼표로 구분하여 나열됩니다. 이 매개 변수는 프로그램의 실제 변수 이름이 아니며 함수의 범위로 제한된 변수입니다. 함수가 실행될 때 함수가 실행을 완료 할 때까지 전달 된 값이 함수에 정의 된 매개 변수에 임시로 지정됩니다.
 
 ```javascript
-function sayHello (사람) {
-  console.log ( "hello"+ person);
+function sayHello(person) {
+  console.log("hello "+person);
 }
-sayHello ( "제니");
+sayHello("jenny");
 ```
 
 ```javascript
@@ -292,10 +292,10 @@ addNumbers (3, -10);
 
 ```javascript
 // with p5.js
-함수 drawEllipse (x, y) {
-  타원 (x, y, 50, 50);
+function drawEllipse(x, y) {
+  ellipse(x, y, 50, 50);
 }
-drawEllipse (mouseX, mouseY);
+drawEllipse(mouseX, mouseY);
 ```
 
 ### 값 반환하기
@@ -321,16 +321,16 @@ console.log(name); // "super jenny"
 ```
 ```javascript
 // p5.js에는 다음과 같은 내장 함수가 있습니다.
-var x = 무작위 (100);
+var x = random(100);
 console.log (x);
 
 // p5.js 함수를 사용하여 직접 작성할 수도 있습니다.
-함수 addJitter (x) {
-  var y = x + random (-1, 1); // p5.js 임의의 fxn을 사용합니다.
+function addJitter(x) {
+  var y = x + random (-1, 1); // +1 또는 -1이 더해집니다.
   y를 반환;
 }
 var result = addJitter (10);
-console.log (결과); // 10.3 또는 9.8 or ...
+console.log (result); // 10.3 또는 9.8 or ...
 ```
 
 
@@ -342,17 +342,17 @@ console.log (결과); // 10.3 또는 9.8 or ...
 
 ```javascript
 var xGlobal = "global";
-
-function globalLocalTest () {
-  var xLocal = "local";
-  console.log ( "function global :"+ xGlobal);
-  console.log ( "내부 함수 local :"+ xLocal);
+	
+function globalLocalTest() {
+  var xLocal = "local";
+  console.log("inside function global: " + xGlobal);
+  console.log("inside function local: " + xLocal);		
 }
-
-globalLocalTest ();
-
-console.log ( "외부 함수 전역 :"+ xGlobal);
-console.log ( "외부 함수 local :"+ xLocal);
+	
+globalLocalTest();
+	
+console.log("outside function global: " + xGlobal);
+console.log("outside function local: " + xLocal);
 ```
 
 ### 경고
@@ -362,7 +362,7 @@ console.log ( "외부 함수 local :"+ xLocal);
 ```javascript
 var a = 10;
 function doStuff () {
-  var a = "cats"; // 좋아,하지만 하지마!
+  var a = "cats"; // 오류는 안 나지만 하지 않는게 맞습니다.
   console.log (a);
 }
 console.log (a);
@@ -376,7 +376,7 @@ console.log (a);
 var arr = []; // 빈 배열
 var fruits = [ "apple", "dragonfruit", "banana", "starfruit"];
 var age = [10, 21, 89, 3, 68];
-var misc = [ "호박", 10.4, "dog", false, -1]; // 배열은 다른 데이터 유형의 항목을 가질 수 있습니다.
+var misc = ["pumpkin", 10.4, "dog", false, -1]; // 배열은 다른 데이터 유형의 항목을 가질 수 있습니다.
 var more_misc = [ "dustpan", "k", fruits, misc]; // 배열은 다른 배열을 포함 할 수 있습니다.
 ```
 
@@ -393,11 +393,11 @@ console.log(arr[1]); // "sludge"
 for 루프를 사용하여 배열을 반복 할 수 있습니다.
 
 ```javascript
-var arr = [ "버섯", "치어 리더", "스파클링 워터"];
-for (var i = 0; i <3; i ++) {
-  arr [i] = "사랑한다"+ arr [i];
+var arr = ["mushrooms", "cheerios", "sparkling water"];
+for (var i=0; i<3; i++) {
+  arr[i] = "I love "+arr[i];
 }
-console.log (arr); // [ "나는 버섯을 좋아한다", "나는 치어 리더가 좋다", "나는 스파크를 사랑한다]"
+console.log(arr); // ["I love mushrooms", "I love cheerios", "I love sparking water"]
 ```
 
 문자열과 마찬가지로 배열에는 몇 가지 내장 된 편리한 속성과 메서드가 있습니다. [MDN 배열 참조] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array#Methods)에서이 모든 것을 볼 수 있습니다. 일반적인 것들 중 몇 가지가 있습니다.
@@ -411,7 +411,7 @@ var arr = [3, 5, 19];
 for (var i = 0; i <arr.length; i ++) {
   arr [i] * = 2;
 }
-console.log (arr.length); // 삼
+console.log (arr.length); // 3
 console.log (arr); // [6, 10, 38]
 ```
 
@@ -455,13 +455,13 @@ function Cat () {
 생성자를 사용하여 객체의 새 인스턴스를 만들려면 "new"다음에 클래스 이름과 괄호 집합을 작성합니다.
 
 ```javascript
-var cat0 = 새 Cat ();
+var cat0 = new Cat();
 ```
 
 이 객체를 콘솔에 기록하면 빈 중괄호 세트가 출력된다는 것을 알 수 있습니다.
 
 ```javascript
-console.log (cat0); // 고양이 {}
+console.log(cat0); // Cat {}
 ```
 
  이것이 정말로이 모든 대상이며, 다음과 같이 쓰면 똑같은 것을 만들 수 있습니다 :
@@ -483,32 +483,32 @@ var cat2 = {};
 속성은 객체 내의 변수입니다. 그들은`this.propertyName = propertyValue; '형식으로 라인을 포함함으로써 생성자에서 설정 될 수 있습니다. 객체 생성자 함수 내에서 생성되는 새 인스턴스를 항상 참조하는 특수 변수 "this"가 있습니다. 따라서 함수가`this.propertyName = propertyValue; '를 포함 할 때 인스턴스화시 모든 새로운 인스턴스에 주어진 속성과 값이 자동으로 할당된다는 것을 의미합니다.
 
 ```javascript
-function Cat () {
-  this.name = "마고";
-  this.age = 8;
-  this.color = "검은 색";
+function Cat() {
+  this.name = "Margot";
+  this.age = 8;
+  this.color = "Black";
 }
 ```
 
 Cat 객체를 생성하고 로그하는 경우, 빈 인스턴스 대신에 새로운 인스턴스가 속성을 갖게됩니다.
 
 ```javascript
-var cat0 = 새 Cat ();
-console.log (cat0); // Cat {name : "Margot", 나이 : 8, color : "Black"}
+var cat0 = new Cat();
+console.log(cat0); // Cat {name: "Margot", age: 8, color: "Black"}
 }
 ```
 
 `.propertyName`을 사용하여 이러한 속성에 직접 액세스하고 수정할 수 있습니다.
 
 ```javascript
-console.log (cat0.name); // "마고"
-cat0.name = "샘"; // 이름을 Sam으로 변경합니다.
-console.log (cat0.name); // "샘"
+console.log(cat0.name); // "마고"
+cat0.name = "Sam"; // 이름을 Sam으로 변경합니다.
+console.log(cat0.name);  // "Sam"
 
 cat0.age ++; // 연령을 1 씩 증가시킵니다.
 console.log (cat0.age); // 9
 
-console.log (cat0.color); // "블랙"
+console.log (cat0.color); // "Black"
 ```
 
 ## 메소드 추가하기
@@ -517,13 +517,13 @@ console.log (cat0.color); // "블랙"
 ```javascript
 function Cat () {
   // 몇 가지 속성을 설정하십시오.
-  this.name = "마고";
-  this.age = 8;
-  this.color = "검은 색";
+  this.name = "Margot";
+  this.age = 8;
+  this.color = "Black";
 
   // 몇 가지 메소드를 설정한다.
   this.greet = function () {
-    console.log ( "안녕하세요, 저는 + this.name입니다.);
+    console.log ( "Hello, I'm " + this.name);
   }
 ```
 
@@ -531,7 +531,7 @@ function Cat () {
 
 ```javascript
 function doSomething () {
-  console.log ( "나는 뭔가하고있어!");
+  console.log ( "저는 뭔가하고 있습니다!");
 }
 ```
 
@@ -539,7 +539,7 @@ function doSomething () {
 
 ```javascript
 var doSomething = function () {
-  console.log ( "나는 뭔가하고있어!");
+  console.log ( "저는 뭔가하고 있습니다!");
 };
 ```
 
@@ -551,17 +551,17 @@ var doSomething = function () {
 
 ```javascript
 this.greet = function () {
-  console.log ( "안녕하세요, 저는 + this.name입니다.);
+  console.log ("Hello, I'm " + this.name);
 }
 ```
 
 인스턴스의이 메서드를 호출하면 속성에 액세스하는 것과 비슷합니다.
 
 ```javascript
-var cat0 = 새 Cat ();
+var cat0 = new Cat();
 cat0.greet (); // "안녕하세요, 마고입니다."
 
-cat0.name = "샘";
+cat0.name = "Sam";
 cat0.greet (); // "안녕하세요, 샘입니다.";
 ```
 
@@ -588,7 +588,7 @@ cat1.greet(); // "Hello, I'm Jay"
 ```
 # 코드 형식 지정
 
-### 댓글
+### 주석(Comment)
 
 코드에 주석을 추가하여 일을 기억하고 일이 잘못 될 때 디버깅하는 것이 좋습니다. 주석 달기는 코드 덩어리를 신속하게 제거하거나 추가하는 데 유용 할 수 있습니다 (청크를 삭제하는 것보다 안전합니다). JavaScript의 주석은 Java 또는 C의 주석과 유사합니다.
 
@@ -597,9 +597,9 @@ cat1.greet(); // "Hello, I'm Jay"
 ```
 ```javascript
   / *
-    배수
-    선
-    논평
+    여러
+    줄
+    주석
   * /
 ```
 
@@ -608,7 +608,7 @@ cat1.greet(); // "Hello, I'm Jay"
 중괄호를 도입 할 때마다 내부의 모든 것을 들여 쓰기해야합니다. 두 개의 공백이나 네 개를 사용할 수 있지만 일관성을 유지하십시오. 이렇게하면 나중에 코드를 이해하는 데 도움이됩니다.
 
 ```javascript
-함수 doStuff (x) {
+function doStuff (x) {
   if (x> 0) {
     console.log ( "x는 0보다 큽니다");
   } else {
