@@ -376,8 +376,12 @@ console.log (a);
 var arr = []; // 빈 배열
 var fruits = [ "apple", "dragonfruit", "banana", "starfruit"];
 var age = [10, 21, 89, 3, 68];
-var misc = ["pumpkin", 10.4, "dog", false, -1]; // 배열은 다른 데이터 유형의 항목을 가질 수 있습니다.
-var more_misc = [ "dustpan", "k", fruits, misc]; // 배열은 다른 배열을 포함 할 수 있습니다.
+
+var misc = ["pumpkin", 10.4, "dog", false, -1];
+// 배열은 다른 데이터 유형의 항목을 가질 수 있습니다.
+
+var more_misc = [ "dustpan", "k", fruits, misc];
+// 배열은 다른 배열을 포함 할 수 있습니다.
 ```
 
 배열의 항목을 인덱스별로 배치하거나 액세스 할 수 있습니다. 배열의 첫 번째 항목에는 인덱스 0이 있습니다.
@@ -397,7 +401,8 @@ var arr = ["mushrooms", "cheerios", "sparkling water"];
 for (var i=0; i<3; i++) {
   arr[i] = "I love "+arr[i];
 }
-console.log(arr); // ["I love mushrooms", "I love cheerios", "I love sparking water"]
+console.log(arr); 
+// ["I love mushrooms","I love cheerios", "I love sparking water"]
 ```
 
 문자열과 마찬가지로 배열에는 몇 가지 내장 된 편리한 속성과 메서드가 있습니다. [MDN 배열 참조] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array#Methods)에서이 모든 것을 볼 수 있습니다. 일반적인 것들 중 몇 가지가 있습니다.
